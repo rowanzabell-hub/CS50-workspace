@@ -446,7 +446,6 @@ def setup_lights(scene):
     scene.add_point_light(0, 0, 100, 200, 200, 200, 1.0)
 
 def setup_cameras(scene):
-    def setup_cameras(scene):
     scene.add_camera(0, 25, 70, 0)
     scene.add_camera(-15, 25, 65, -15)
     scene.add_camera(-25, 25, 60, -25)
