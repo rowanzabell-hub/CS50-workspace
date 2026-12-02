@@ -447,16 +447,9 @@ def setup_lights(scene):
 
 def setup_cameras(scene):
     scene.add_camera(0, 25, 70, 0)
-    scene.add_camera(-15, 25, 65, -15)
-    scene.add_camera(-25, 25, 60, -25)
-    scene.add_camera(-15, 20, 45, -15)
-    scene.add_camera(0, 20, 40, 0)
-    scene.add_camera(15, 20, 45, 15)
-    scene.add_camera(25, 25, 60, 25)
-    scene.add_camera(15, 25, 65, 15)
+    scene.add_camera(0, 18, 40, 0)
     scene.add_camera(0, 25, 70, 0)
-
-
+    
 def add_ground(scene):
     # Add a large gray box for the ground
     scene.add_box(0, -25, 0, 1000, 50, 1000, 255, 255, 255)
