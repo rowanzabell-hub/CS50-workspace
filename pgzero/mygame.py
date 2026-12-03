@@ -2,4 +2,6 @@ WIDTH = 800
 HEIGHT = 600
 
 def draw():
-    screen.fill("pink")
+        screen,clear()
+        screen.draw.circle((400, 300),30, 'white')
+
