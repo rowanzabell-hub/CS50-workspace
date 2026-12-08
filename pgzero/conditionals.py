@@ -21,6 +21,7 @@ def update():
         alien.y -= 2
     if keyboard.down:
         alien.y += 2
+
     # Get started:
     # Add controls so the alien can move in all 4 directions
 
