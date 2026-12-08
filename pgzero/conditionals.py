@@ -12,7 +12,7 @@ def draw():
     alien.draw()
     screen.draw.text(str(alien.x), (10, 10), color="black")
 
-def update():
+def move_alien():
     if keyboard.right:
         alien.x += 2
     if keyboard.left:
@@ -37,6 +37,8 @@ def update():
         alien.top = 0
     if alien.bottom > HEIGHT:
         alien.bottom = HEIGHT
+def update():
+    move_alien()
 
 
     # Get started:
