@@ -14,6 +14,7 @@ ball.topleft = 0,0
 def draw():
     screen.fill("white")
     alien.draw()
+    ball.draw()
     screen.draw.text(str(alien.x), (10, 10), color="black")
 
 def move_alien():
