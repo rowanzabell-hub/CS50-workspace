@@ -29,7 +29,15 @@ def update():
         #alien.pos = 400,300
     #if alien.y < 0:
        # alien.pos = 400,300
-if
+    if alien.right > WIDTH:
+        alien.right = WIDTH
+    if alien.left < 0:
+        alien.left = 0
+    if alien.top < 0:
+        alien.top = 0
+    if alien.bottom > HEIGHT:
+        alien.bottom = HEIGHT
+
 
     # Get started:
     # Add controls so the alien can move in all 4 directions
