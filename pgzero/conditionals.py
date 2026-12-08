@@ -2,6 +2,8 @@ import pgzrun
 
 WIDTH = 800
 HEIGHT = 600
+speed = 5
+
 
 alien = Actor('alien')
 alien.pos = 400, 300
@@ -14,13 +16,13 @@ def draw():
 
 def move_alien():
     if keyboard.right:
-        alien.x += 2
+        alien.x += speed
     if keyboard.left:
-        alien.x -= 2
+        alien.x -= speed
     if keyboard.up:
-        alien.y -= 2
+        alien.y -= speed
     if keyboard.down:
-        alien.y += 2
+        alien.y += speed
     #if alien.x > WIDTH:
         #alien.pos = 400, 300
     #if alien.x < 0:
