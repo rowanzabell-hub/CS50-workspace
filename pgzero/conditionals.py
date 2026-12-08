@@ -29,7 +29,7 @@ def update():
         alien.pos = 400,300
     if alien.y < 0:
         alien.pos = 400,300
-        
+
 
     # Get started:
     # Add controls so the alien can move in all 4 directions
