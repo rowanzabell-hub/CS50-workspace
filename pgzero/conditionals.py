@@ -7,6 +7,8 @@ speed = 5
 
 alien = Actor('alien')
 alien.pos = 400, 300
+ball = Actor ('ball')
+ball.topleft = 0,0
 
 
 def draw():
