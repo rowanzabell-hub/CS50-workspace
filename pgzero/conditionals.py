@@ -3,12 +3,14 @@ import pgzrun
 WIDTH = 800
 HEIGHT = 600
 SPEED = 5
-
-
+BALLSPEED = 4
 alien = Actor('alien')
-alien.pos = 400, 300
 ball = Actor ('ball')
-ball.topleft = 0,0
+
+alien.pos = 400, 300
+ball.vx=BALLSPEED
+ball.vy=BALLSPEED
+
 
 
 def draw():
@@ -42,7 +44,7 @@ def move_alien():
         alien.y = 0
     if alien.y > HEIGHT:
         alien.y = HEIGHT
-        
+
 def update():
     move_alien()
 
