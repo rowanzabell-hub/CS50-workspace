@@ -31,7 +31,7 @@ def move_alien():
     if alien.x > WIDTH:
         alien.pos
     if alien.x < 0:
-        alien.pos =
+        alien.x = 0 
     if alien.y > HEIGHT:
         alien.pos =
     if alien.y < 0:
