@@ -35,13 +35,13 @@ def move_alien():
     #if alien.y < 0:
        # alien.pos = 400,300
     if alien.right > WIDTH:
-        alien.right = WIDTH
-    if alien.left < 0:
-        alien.left = 0
-    if alien.top < 0:
-        alien.top = 0
-    if alien.bottom > HEIGHT:
-        alien.bottom = HEIGHT
+        alien.x  = WIDTH
+    if alien.x < 0:
+        alien.x = 0
+    if alien.y < 0:
+        alien.y = 0
+    if alien.y > HEIGHT:
+        alien.y = HEIGHT
 def update():
     move_alien()
 
