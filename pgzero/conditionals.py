@@ -21,19 +21,19 @@ def move_alien():
     if keyboard.right:
         alien.x += SPEED
     if keyboard.left:
-        alien.x -= speed
+        alien.x -= SPEED
     if keyboard.up:
-        alien.y -= speed
+        alien.y -= SPEED
     if keyboard.down:
-        alien.y += speed
-    #if alien.x > WIDTH:
-        #alien.pos = 400, 300
-    #if alien.x < 0:
-       # alien.pos = 400,300
-    #if alien.y > HEIGHT:
-        #alien.pos = 400,300
-    #if alien.y < 0:
-       # alien.pos = 400,300
+        alien.y += SPEED
+    if alien.x > WIDTH:
+        alien.pos
+    if alien.x < 0:
+        alien.pos =
+    if alien.y > HEIGHT:
+        alien.pos =
+    if alien.y < 0:
+        alien.pos =
     if alien.right > WIDTH:
         alien.x  = WIDTH
     if alien.x < 0:
