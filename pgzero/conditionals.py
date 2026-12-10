@@ -42,6 +42,7 @@ def move_alien():
         alien.y = 0
     if alien.y > HEIGHT:
         alien.y = HEIGHT
+        
 def update():
     move_alien()
 
