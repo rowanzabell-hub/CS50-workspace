@@ -29,13 +29,13 @@ def move_alien():
     if keyboard.down:
         alien.y += SPEED
     if alien.x > WIDTH:
-        alien.pos
+        alien.x = WIDTH
     if alien.x < 0:
-        alien.x = 0 
+        alien.x = 0
     if alien.y > HEIGHT:
-        alien.pos =
+        alien.pos = HEIGHT
     if alien.y < 0:
-        alien.pos =
+        alien.x = 0
     if alien.right > WIDTH:
         alien.x  = WIDTH
     if alien.x < 0:
