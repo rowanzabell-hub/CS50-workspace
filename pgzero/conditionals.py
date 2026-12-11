@@ -59,8 +59,9 @@ def move_alien():
         alien.y = HEIGHT
 
 def update():
-    move_alien()
-    move_ball()
+    if not alien.colliderect(ball):
+        move_alien()
+        move_ball()
 
 
     # Get started:
