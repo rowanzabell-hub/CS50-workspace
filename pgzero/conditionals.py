@@ -10,7 +10,7 @@ ball = Actor ('ball')
 alien.pos = 400, 300
 ball.vx=BALLSPEED
 ball.vy=BALLSPEED
-
+ball.topleft = 0,0
 
 
 def draw():
