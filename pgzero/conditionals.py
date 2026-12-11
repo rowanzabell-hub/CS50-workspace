@@ -18,7 +18,11 @@ def draw():
     alien.draw()
     ball.draw()
     screen.draw.text(str(alien.x), (10, 10), color="black")
-def move_ball
+
+def move_ball():
+    ball.x += ball.vx
+    ball.y += ball.vy
+
 
 def move_alien():
     if keyboard.right:
@@ -48,6 +52,7 @@ def move_alien():
 
 def update():
     move_alien()
+    move_ball()
 
 
     # Get started:
