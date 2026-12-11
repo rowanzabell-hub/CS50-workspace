@@ -22,7 +22,7 @@ def draw():
 def move_ball():
     ball.x += ball.vx
     ball.y += ball.vy
-    if ball.righ >= WIDTH:
+    if ball.right >= WIDTH:
         ball.vx = -BALLSPEED
 
 
