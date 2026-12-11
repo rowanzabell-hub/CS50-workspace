@@ -24,7 +24,9 @@ def move_ball():
     ball.y += ball.vy
     if ball.right >= WIDTH:
         ball.vx = -BALLSPEED
-
+    if ball.left <= 0:
+        ball.vx = BALLSPEED
+    if ball.bottom >
 
 def move_alien():
     if keyboard.right:
