@@ -20,6 +20,7 @@ def draw():
     screen.draw.text(str(alien.x), (10, 10), color="black")
     if alien.colliderect(ball):
         screen.draw.text("YOU LOSE!" , (300, 250), color="red", fontsize=50)
+        
 def move_ball():
     ball.x += ball.vx
     ball.y += ball.vy
