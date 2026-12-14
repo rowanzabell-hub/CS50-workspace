@@ -14,6 +14,7 @@ ball.vy=BALLSPEED
 ball.topleft = 0,0
 
 def draw():
+    global lives
     screen.fill("light pink")
     alien.draw()
     ball.draw()
@@ -21,8 +22,6 @@ def draw():
     if alien.colliderect(ball):
         screen.draw.text("YOU LOSE!" , (300, 250), color="red", fontsize=50)
         lives -= 1
-def draw():
-    global lives
 def move_ball():
     ball.x += ball.vx
     ball.y += ball.vy
