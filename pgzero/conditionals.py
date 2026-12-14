@@ -14,7 +14,7 @@ ball.vy=BALLSPEED
 ball.topleft = 0,0
 
 def draw():
-    screen.fill("white")
+    screen.fill("light pink")
     alien.draw()
     ball.draw()
     screen.draw.text(str(lives), (10, 10), color="black")
